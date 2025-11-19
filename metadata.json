@@ -1,0 +1,5 @@
+{
+  "name": "Spa Linen Tracker",
+  "description": "A digital logbook for hotel spa staff to track linen distribution and collection (in/out) with automatic balancing.",
+  "requestFramePermissions": []
+}
